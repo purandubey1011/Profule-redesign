@@ -24,7 +24,7 @@ const ProteinExperience = () => {
   ];
 
   return (
-    <section className="relative z-40 -mt-px overflow-visible bg-[#fff] px-[80px] py-[40px]">
+    <section className="relative z-40 -mt-px overflow-visible bg-[#fff] px-[80px] pt-[40px] pb-[200px]">
       <div className="mx-auto flex max-w-full items-center justify-between gap-10">
         {/* Left Content */}
         <div className="relative z-10 w-[48%]">
